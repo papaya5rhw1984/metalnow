@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">금·은 시세</string>
+    <string name="widget_desc">금 시세 한 줄 — 전일 종가 대비 등락</string>
+</resources>
